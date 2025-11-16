@@ -1,0 +1,148 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #121212;
+    color: white;
+}
+
+/* CONTAINER DE CADASTRO */
+.cadastro-pagina {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* CARD DE CADASTRO */
+.cadastro-card {
+    background-color: #1e1e1e;
+    color: white;
+    width: 900px;
+    max-width: 100%;
+    border-radius: 10px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+/* FORMULÁRIO (LADO ESQUERDO) */
+.formulario {
+    flex: 1;
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.formulario h2 {
+    color: orangered;
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* LABELS */
+.formulario label {
+    font-weight: 700;
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* INPUTS */
+.formulario input {
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 18px;
+    border-radius: 20px;
+    border: none;
+    background-color: #e0e0e0;
+    color: #333;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.formulario input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+.formulario input:focus {
+    outline: none;
+    background-color: #fff;
+}
+
+/* BOTÕES */
+.botoes {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn-enviar, .btn-contato {
+    padding: 10px 25px;
+    border-radius: 5px;
+    border: 3px solid orangered;
+    text-transform: uppercase;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+/* Botão vermelho principal */
+.btn-enviar {
+    background-color: orangered;
+    color: white;
+}
+
+.btn-enviar:hover {
+    background-color: #ff704d;
+    border-color: #ff704d;
+}
+
+/* Botão secundário */
+.btn-contato {
+    background-color: transparent;
+    color: orangered;
+}
+
+.btn-contato:hover {
+    background-color: orangered;
+    color: white;
+}
+
+/* IMAGEM LADO DIREITO */
+.imagem-lado {
+    flex: 1;
+    overflow: hidden;
+}
+
+.imagem-lado img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .cadastro-card {
+        flex-direction: column;
+    }
+
+    .imagem-lado {
+        height: 250px;
+        border-radius: 0 0 10px 10px;
+    }
+}
